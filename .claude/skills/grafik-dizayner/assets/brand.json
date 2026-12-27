@@ -1,0 +1,27 @@
+{
+  "status": "namuna",
+  "name": "Brend nomi",
+  "handle": "@brend",
+  "logo": null,
+  "logoOnDark": null,
+  "colors": {
+    "bg": "#FFFFFF",
+    "ink": "#101418",
+    "primary": "#1F3BFF",
+    "onPrimary": "#FFFFFF",
+    "accent": "#D7FF3E",
+    "onAccent": "#101418",
+    "muted": "#5B6470"
+  },
+  "fonts": {
+    "heading": "Onest",
+    "body": "Onest",
+    "files": [
+      { "family": "Onest", "weight": 400, "file": "fonts/Onest-400.ttf" },
+      { "family": "Onest", "weight": 600, "file": "fonts/Onest-600.ttf" },
+      { "family": "Onest", "weight": 800, "file": "fonts/Onest-800.ttf" }
+    ]
+  },
+  "tone": "",
+  "rules": []
+}

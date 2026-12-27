@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="uz">
+<meta charset="utf-8">
+<style>
+  /* Brend o'zgaruvchilari va shriftlarni render.mjs qo'shadi:
+     --bg --ink --primary --on-primary --accent --on-accent --muted
+     --font-heading --font-body --w --h --safe-top --safe-right --safe-bottom --safe-left */
+  .slide { padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+           background: var(--bg); color: var(--ink); display: flex; flex-direction: column; }
+  h1 { font: 800 112px/1.02 var(--font-heading); letter-spacing: -.03em; text-wrap: balance; }
+  p  { font: 400 40px/1.35 var(--font-body); }
+  /* Formatga xos o'zgarish: */
+  html[data-format="story"] h1 { font-size: 128px; }
+</style>
+<!-- Har bir .slide = bitta fayl (karuselda bir nechta) -->
+<section class="slide">
+  <h1>Sarlavha</h1>
+  <p>Izoh</p>
+</section>
+</html>
